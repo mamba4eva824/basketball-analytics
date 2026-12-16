@@ -25,5 +25,13 @@ Pre-game reports written with the `scouting-report` skill from `/api/matchup`, a
 | 2026-11-15 | Lakers @ Suns | [2026-11-15-LAL-at-PHX.md](2026-11-15-LAL-at-PHX.md) (written before tip-off, as of Nov 15) | [W 131-123](2026-11-15-LAL-at-PHX-postgame.md) |
 | 2026-11-17 | Hornets @ Lakers | [2026-11-17-CHA-at-LAL.md](2026-11-17-CHA-at-LAL.md) (backfilled, as of Nov 17) | [W 118-114 OT](2026-11-17-CHA-at-LAL-postgame.md) |
 | 2026-11-18 | Jazz @ Lakers | [2026-11-18-UTA-at-LAL.md](2026-11-18-UTA-at-LAL.md) (written before tip-off, as of Nov 18) | [L 97-109](2026-11-18-UTA-at-LAL-postgame.md) |
-| 2026-11-20 | Kings @ Lakers | [2026-11-20-SAC-at-LAL.md](2026-11-20-SAC-at-LAL.md) (written before tip-off, as of Nov 20) | — |
+| 2026-11-20 | Kings @ Lakers | [2026-11-20-SAC-at-LAL.md](2026-11-20-SAC-at-LAL.md) (written before tip-off, as of Nov 20) | [W 106-104](2026-11-20-SAC-at-LAL-postgame.md) |
 | 2026-11-23 | Jazz @ Lakers | [2026-11-23-UTA-at-LAL.md](2026-11-23-UTA-at-LAL.md) (written before tip-off, as of Nov 23) | [W 109-94](2026-11-23-UTA-at-LAL-postgame.md) |
+| 2026-11-27 | Lakers @ Spurs | [2026-11-27-LAL-at-SAS.md](2026-11-27-LAL-at-SAS.md) (written before tip-off, as of Nov 27) | [L 96-99](2026-11-27-LAL-at-SAS-postgame.md) |
+| 2026-11-29 | Lakers @ Grizzlies | [2026-11-29-LAL-at-MEM.md](2026-11-29-LAL-at-MEM.md) (written before tip-off, as of Nov 28) | [W 103-95](2026-11-29-LAL-at-MEM-postgame.md) |
+| 2026-11-30 | Lakers @ Rockets | [2026-11-30-LAL-at-HOU.md](2026-11-30-LAL-at-HOU.md) (written before tip-off, as of Nov 30) | [L 105-110](2026-11-30-LAL-at-HOU-postgame.md) |
+| 2026-12-02 | Lakers @ Pelicans | [2026-12-02-LAL-at-NOP.md](2026-12-02-LAL-at-NOP.md) (written before tip-off, as of Dec 1) | [W 129-123](2026-12-02-LAL-at-NOP-postgame.md) |
+| 2026-12-06 | Lakers @ Thunder | [2026-12-06-LAL-at-OKC.md](2026-12-06-LAL-at-OKC.md) (backfilled, as of Dec 6) | [W 117-113](2026-12-06-LAL-at-OKC-postgame.md) |
+| 2026-12-10 | Jazz @ Lakers | [2026-12-10-UTA-at-LAL.md](2026-12-10-UTA-at-LAL.md) (written before tip-off, as of Dec 10) | [L 119-120](2026-12-10-UTA-at-LAL-postgame.md) |
+| 2026-12-14 | Pelicans @ Lakers | [2026-12-14-NOP-at-LAL.md](2026-12-14-NOP-at-LAL.md) (written before tip-off, as of Dec 14) | [W 111-103](2026-12-14-NOP-at-LAL-postgame.md) |
+| 2026-12-16 | Lakers @ Timberwolves | [2026-12-16-LAL-at-MIN.md](2026-12-16-LAL-at-MIN.md) (written before tip-off, as of Dec 16) | — |
