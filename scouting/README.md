@@ -35,3 +35,4 @@ Pre-game reports written with the `scouting-report` skill from `/api/matchup`, a
 | 2026-12-10 | Jazz @ Lakers | [2026-12-10-UTA-at-LAL.md](2026-12-10-UTA-at-LAL.md) (written before tip-off, as of Dec 10) | [L 119-120](2026-12-10-UTA-at-LAL-postgame.md) |
 | 2026-12-14 | Pelicans @ Lakers | [2026-12-14-NOP-at-LAL.md](2026-12-14-NOP-at-LAL.md) (written before tip-off, as of Dec 14) | [W 111-103](2026-12-14-NOP-at-LAL-postgame.md) |
 | 2026-12-16 | Lakers @ Timberwolves | [2026-12-16-LAL-at-MIN.md](2026-12-16-LAL-at-MIN.md) (written before tip-off, as of Dec 16) | — |
+| 2026-12-18 | Lakers @ Timberwolves | [2026-12-18-LAL-at-MIN.md](2026-12-18-LAL-at-MIN.md) (written before tip-off, as of Dec 18) | — |
