@@ -37,3 +37,4 @@ Pre-game reports written with the `scouting-report` skill from `/api/matchup`, a
 | 2026-12-16 | Lakers @ Timberwolves | [2026-12-16-LAL-at-MIN.md](2026-12-16-LAL-at-MIN.md) (written before tip-off, as of Dec 16) | [W 121-118](2026-12-16-LAL-at-MIN-postgame.md) |
 | 2026-12-18 | Lakers @ Timberwolves | [2026-12-18-LAL-at-MIN.md](2026-12-18-LAL-at-MIN.md) (written before tip-off, as of Dec 18) | [W 131-116](2026-12-18-LAL-at-MIN-postgame.md) |
 | 2026-12-19 | Lakers @ Nuggets | [2026-12-19-LAL-at-DEN.md](2026-12-19-LAL-at-DEN.md) (written before tip-off, as of Dec 19) | [W 114-106](2026-12-19-LAL-at-DEN-postgame.md) |
+| 2026-12-21 | Pacers @ Lakers | [2026-12-21-IND-at-LAL.md](2026-12-21-IND-at-LAL.md) (written before tip-off, as of Dec 21) | — |
