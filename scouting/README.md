@@ -41,4 +41,4 @@ Pre-game reports written with the `scouting-report` skill from `/api/matchup`, a
 | 2026-12-23 | Nuggets @ Lakers | [2026-12-23-DEN-at-LAL.md](2026-12-23-DEN-at-LAL.md) (written before tip-off, as of Dec 23) | [L 110-132](2026-12-23-DEN-at-LAL-postgame.md) |
 | 2026-12-25 | 76ers @ Lakers | [2026-12-25-PHI-at-LAL.md](2026-12-25-PHI-at-LAL.md) (written before tip-off, as of Dec 25) | [L 104-126](2026-12-25-PHI-at-LAL-postgame.md) |
 | 2026-12-27 | Grizzlies @ Lakers | [2026-12-27-MEM-at-LAL.md](2026-12-27-MEM-at-LAL.md) (backfilled, as of Dec 27) | [W 110-98](2026-12-27-MEM-at-LAL-postgame.md) |
-| 2026-12-29 | Rockets @ Lakers | [2026-12-29-HOU-at-LAL.md](2026-12-29-HOU-at-LAL.md) (written before tip-off, as of Dec 29) | |
+| 2026-12-29 | Rockets @ Lakers | [2026-12-29-HOU-at-LAL.md](2026-12-29-HOU-at-LAL.md) (written before tip-off, as of Dec 29) | [W 131-113](2026-12-29-HOU-at-LAL-postgame.md) |
